@@ -18,13 +18,13 @@
   color: #633F35;
 }
 
+/* 導入文 */
 .service-intro {
   max-width: 850px;
   margin: 0 auto 80px;
   font-size: 16px;
-  line-height: 2.3;
+  line-height: 1.9;
 }
-
 
 /* =========================
    各サービス
@@ -270,14 +270,6 @@
     padding: 55px 0 80px;
   }
 
-  .service-intro {
-    width: 100%;
-    max-width: none;
-    margin: 0 0 45px;
-    box-sizing: border-box;
-    font-size: 14px;
-    line-height: 2.3;
-  }
 
   .service-detail {
     flex-direction: column;
@@ -391,18 +383,6 @@
 }
 
 
-/* Service page intro text: restore readable size on mobile */
-.service-intro {
-  font-size: 20px;
-  line-height: 2.1;
-}
-
-@media (max-width: 800px) {
-  .service-intro {
-    font-size: 20x;
-    line-height: 1.5;
-  }
-}
 
 /* Mobile: same text-column width for the intro and service descriptions. */
 @media (max-width: 800px) {
@@ -427,18 +407,6 @@
   }
 }
 
-/* サービスページ：導入文 */
-.service-intro {
-  font-size: 20px;
-  line-height: 2.1;
-}
-
-@media (max-width: 800px) {
-  .service-intro {
-    font-size: 16px;
-    line-height: 1.9;
-  }
-}
 
 /* スマホ：文章の左右幅を統一 */
 @media (max-width: 800px) {
@@ -460,5 +428,27 @@
   .service-detail {
     padding-left: 0;
     padding-right: 0;
+  }
+}
+
+/* SERVICE：導入文の文字サイズを統一 */
+.service-intro {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+@media (max-width: 800px) {
+    .service-intro {
+        font-size: 16px;
+        line-height: 1.9;
+    }
+  }
+
+  /* スマホ：導入文 */
+@media (max-width: 800px) {
+  .service-intro {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 45px;
   }
 }

@@ -798,3 +798,8 @@ body {
     line-height: 1.9;
   }
 }
+
+/* ページ全体を滑らかにスクロール */
+html {
+    scroll-behavior: smooth;
+}
