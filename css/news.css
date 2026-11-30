@@ -213,10 +213,11 @@
 
     /* Instagram */
 
-    .news-instagram {
-        width: 100%;
-        margin-bottom: 40px;
-    }
+.news-instagram {
+    width: 90%;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+}
 
     .news-instagram a {
         min-height: 50px;
@@ -407,4 +408,23 @@
     margin-right: auto;
     box-sizing: border-box;
   }
+}
+
+/* ページ番号 */
+.news-pagination button {
+    border-radius: 50%;
+    border: 1px solid #E9C9C0;
+    background: #FFF5F2;
+    color: #633F35;
+}
+
+/* 現在のページ */
+.news-pagination .active {
+    background: #F9B09E;
+    border-color: #F9B09E;
+}
+
+/* 押せない矢印 */
+.news-pagination button:disabled {
+    opacity: 0.35;
 }

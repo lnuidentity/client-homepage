@@ -553,8 +553,7 @@ html {
 /* ABOUT・SERVICE・NEWSの英字見出し */
 .section-en {
     margin: 0 0 8px;
-
-    color: #F07835;
+ color: #D1806C;
     font-family: "Noto Sans JP", sans-serif;
     font-size: 14px;
     font-weight: 700;
@@ -833,10 +832,6 @@ html {
     }
 }
 
-.section-en {
-    color: #A65E51;
-}
-
 .concept h1,
 .service h1,
 .news-heading h1 {
@@ -871,3 +866,5 @@ html {
     box-sizing: border-box;
   }
 }
+
+

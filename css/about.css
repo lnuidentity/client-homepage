@@ -188,3 +188,273 @@
     box-sizing: border-box;
   }
 }
+
+/* =========================
+   沿革・タイムライン
+========================= */
+
+.about-history {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 0;
+}
+
+.history-list {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* 縦ライン：丸と同じ基準位置 */
+.history-list::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 150px;
+    width: 2px;
+    background-color: #EAD8D2;
+}
+
+/* 年ごとのグループ */
+.history-year {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    position: relative;
+}
+
+/* 年 */
+.history-year-label {
+    padding: 8px 25px 30px 0;
+    color: #A65E51;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: right;
+    line-height: 1.8;
+}
+
+/* 丸：年のグループを基準に配置 */
+.history-year::before {
+    content: "";
+    position: absolute;
+    left: 150px;
+    top: 12px;
+
+    width: 14px;
+    height: 14px;
+
+    background-color: #D1806C;
+    border-radius: 50%;
+
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+/* 出来事エリア */
+.history-events {
+    padding: 0 0 35px 45px;
+}
+
+/* 月と出来事 */
+.history-item {
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 15px;
+    margin-bottom: 18px;
+    align-items: start;
+}
+
+.history-item:last-child {
+    margin-bottom: 0;
+}
+
+/* 月 */
+.history-month {
+    color: #A65E51;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.8;
+}
+
+/* 内容 */
+.history-item p {
+    margin: 0;
+    color: #633F35;
+    font-size: 15px;
+    line-height: 2;
+}
+
+
+/* =========================
+   スマートフォン
+========================= */
+
+@media (max-width: 800px) {
+
+    .about-history {
+        width: 90%;
+        padding: 60px 0;
+    }
+
+    /* 年の列 */
+    .history-year {
+        grid-template-columns: 85px 1fr;
+    }
+
+    .history-year-label {
+        padding: 5px 15px 25px 0;
+        font-size: 16px;
+    }
+
+    /* 縦ライン：丸と同じ85pxの位置 */
+    .history-list::before {
+        left: 85px;
+    }
+
+    /* 丸：縦ラインと同じ位置 */
+    .history-year::before {
+        left: 85px;
+        top: 9px;
+        width: 10px;
+        height: 10px;
+    }
+
+    .history-events {
+        padding: 0 0 25px 20px;
+    }
+
+    .history-item {
+        grid-template-columns: 40px 1fr;
+        gap: 8px;
+        margin-bottom: 15px;
+    }
+
+    .history-month {
+        font-size: 14px;
+    }
+
+    .history-item p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+}
+
+
+/* ========================================
+   ワーカーズ・コレクティブについて
+======================================== */
+
+.workers-collective {
+    padding: 80px 5%;
+    background-color: #FFF5F2;
+    box-sizing: border-box;
+}
+
+.workers-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* 説明ブロック */
+.workers-block {
+    margin-bottom: 35px;
+    padding: 30px 35px;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+/* 小見出し */
+.workers-block h3 {
+    margin: 0 0 20px;
+    padding-left: 15px;
+    border-left: 5px solid #F9B09E;
+
+    color: #633F35;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+/* 本文 */
+.workers-block p {
+    margin: 0;
+    color: #633F35;
+    font-size: 16px;
+    line-height: 2.1;
+    letter-spacing: 0.03em;
+}
+
+/* 同じブロック内の段落間 */
+.workers-block p + p {
+    margin-top: 15px;
+}
+
+/* あいについてのメッセージ */
+.workers-message {
+    margin-top: 45px;
+    padding: 30px 35px;
+
+    background-color: #F6D4CC;
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.workers-message p {
+    margin: 0;
+    color: #633F35;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 2;
+}
+
+
+/* ========================================
+   スマートフォン
+======================================== */
+
+@media (max-width: 800px) {
+
+    .workers-collective {
+        padding: 55px 5%;
+    }
+
+    .workers-block {
+        margin-bottom: 25px;
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .workers-block h3 {
+        margin-bottom: 15px;
+        padding-left: 12px;
+        border-left-width: 4px;
+        font-size: 18px;
+    }
+
+    .workers-block p {
+        font-size: 15px;
+        line-height: 1.9;
+        letter-spacing: 0.02em;
+    }
+
+    .workers-message {
+        margin-top: 30px;
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .workers-message p {
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+}
+
+
+/* 英字サブタイトル：全ページ共通カラー */
+.section-en {
+    color: #D1806C;
+}

@@ -172,7 +172,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
                     <!-- 詳細はこちらボタン -->
                     <div class="service-more">
-                        <a href="./service.html">詳細はこちら ▶</a>
+<a href="./service.html#tasukeai">詳細はこちら ▶</a>
                     </div>
 
                     </div>
@@ -195,7 +195,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 サービスの説明</dd>
                     </dl>
                     <div class="service-more">
-    <a href="./service.html">詳細はこちら ▶</a>
+<a href="./service.html#home-care">詳細はこちら ▶</a>
 </div>
 
 </div>
@@ -216,7 +216,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                             <dd>サービスの説明</dd>
                     </dl>
 <div class="service-more">
-    <a href="./service.html">詳細はこちら ▶</a>
+<a href="./service.html#care-plan">詳細はこちら ▶</a>
 </div>
                     </div>
                 </li>
@@ -245,35 +245,13 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 </a>
 
-<div class="news-list">
-            <a href="#" class="news-item">
-                <time datetime="2026-11-10">2026.11.10</time>
-                <span class="news-category">お知らせ</span>
-                <span class="news-title">
-                    ホームページを公開しました。
-                </span>
-                <span class="news-arrow">›</span>
-            </a>
 
-            <a href="#" class="news-item">
-                <time datetime="2026-10-25">2026.10.25</time>
-                <span class="news-category">採用情報</span>
-                <span class="news-title">
-                    一緒に働くスタッフを募集しています。
-                </span>
-                <span class="news-arrow">›</span>
-            </a>
+<div class="news-list" id="news-list">
 
-            <a href="#" class="news-item">
-                <time datetime="2026-10-01">2026.10.01</time>
-                <span class="news-category">活動報告</span>
-                <span class="news-title">
-                    地域交流イベントを開催しました。
-                </span>
-                <span class="news-arrow">›</span>
-            </a>
+    <!-- Googleスプレッドシートからお知らせを読み込みます -->
 
-        </div>
+</div>
+
 
         <div class="news-more">
             <a href="./news.html">お知らせ一覧を見る <span>▶</span></a>
@@ -375,7 +353,36 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         />
     </filter>
 </svg>
+<script>
+const NEWS_API_URL = "https://script.google.com/macros/s/AKfycbwGeK3-7uoUfQKb1KW1WQRmEtfspCRLI4CnHNX9joBtTUIGJkOegum0CiucBrHYry9Tlg/exec";
 
+fetch(NEWS_API_URL)
+  .then(response => response.json())
+  .then(news => {
+    const newsList = document.getElementById("news-list");
+
+    if (!newsList) return;
+
+    newsList.innerHTML = "";
+
+    news.slice(0, 3).forEach(item => {
+const newsItem = document.createElement("a");
+newsItem.className = "news-item";
+newsItem.href = "./news.html";
+
+newsItem.innerHTML = `
+    <time>${item.date}</time>
+    <span class="news-category">${item.category}</span>
+    <span class="news-title">${item.text}</span>
+    <span class="news-arrow">›</span>
+`;
+      newsList.appendChild(newsItem);
+    });
+  })
+  .catch(error => {
+    console.error("お知らせの読み込みに失敗しました", error);
+  });
+</script>
 </body>
 
 </html>
