@@ -282,7 +282,8 @@ html {
 
 /* ラベル内の丸 */
 .badge-dot,
-.badge-dot2 {
+.badge-dot2,
+.badge-dot3 {
     display: inline-block;
     width: 7px;
     height: 7px;
@@ -296,6 +297,10 @@ html {
 .badge-dot2 {
     background-color: #FFCA20;
 }
+.badge-dot3 {
+  background-color: #f6c8bc;
+}
+
 
 /* サービスカード */
 .service-card {
@@ -868,3 +873,21 @@ html {
 }
 
 
+/* バッジを横並びにする */
+.service-badges {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.service-badges .service-badge {
+    margin-top: 15px;
+}
+.service-title h6 {
+    display: inline;
+    margin: 0;
+    font-size: inherit;
+    font-weight: inherit;
+}

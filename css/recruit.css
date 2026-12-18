@@ -13,12 +13,12 @@
 }
 
 .recruit-message-text p {
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 }
 
 .recruit-link {
     max-width: 650px;
-    margin: 60px auto 0;
+    margin: 2px auto 0;
     padding: 40px 20px;
     background: #FFF5F2;
     border-radius: 20px;
@@ -175,4 +175,23 @@
     margin-right: auto;
     box-sizing: border-box;
   }
+}
+
+
+.work-condition ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto 0;
+/* 上：60px ／ 左右：auto ／ 下：0 */
+      padding: 18px 22px;
+  border-radius: 12px;
+  background-color:  #EBCFC5;;
+
+}
+
+.work-condition li {
+    position: relative;
+    padding-left: 1.4em;
+    margin-bottom: 5px;
+    line-height: 1.7;
 }
